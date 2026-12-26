@@ -1,0 +1,15 @@
+export const experience = [
+  { org: "Liquid Intelligent Technologies", type: "Present", role: "Direct Sales Agent",
+    description: "I present internet and ICT solutions to prospective clients, handle enquiries and build client relationships.",
+    areas: ["ICT solutions", "Customer support", "Communication"] },
+  { org: "National Cybersecurity Authority (NCSA)", type: "March to April 2025 · Kacyiru", role: "Cybersecurity Intern",
+    description: "I took part in penetration-testing activities.", areas: ["SQL injection", "Brute-force testing", "Web exploitation"] },
+  { org: "King Faisal Hospital", type: "March to April 2024 · Kacyiru", role: "IT / Network Intern",
+    description: "I assisted with configuring and troubleshooting network devices, and worked with senior network engineers to document infrastructure improvements.",
+    areas: ["Network configuration", "Troubleshooting", "Documentation"] },
+  { org: "Mildev", type: "Technology innovation and development organisation", role: "Representative",
+    description: "I represent Mildev and its technology initiatives.",
+    areas: ["Cybersecurity", "Software development", "Hosting and infrastructure", "Technology innovation", "Digital transformation"] },
+  { org: "YNT", type: "Youth-focused initiative", role: "Program and Project Manager",
+    description: "YNT is an initiative aimed at helping, empowering and transforming young people.", areas: ["Youth empowerment"] },
+];
