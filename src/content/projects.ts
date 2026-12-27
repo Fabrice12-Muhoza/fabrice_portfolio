@@ -28,7 +28,20 @@ export const projects: Project[] = [
       "Stating what a report cannot conclude is part of the analysis.",
       "Small known samples make results easy to check by hand.",
     ],
-    screenshots: [],
+    screenshots: [
+      {
+        src: "/projects/network-traffic-analysis/12-login.png",
+        alt: "CYBERWOLF SOC dashboard login screen",
+        width: 1560,
+        height: 1220,
+      },
+      {
+        src: "/projects/network-traffic-analysis/13-authenticated-overview.png",
+        alt: "CYBERWOLF SOC authenticated network traffic analysis overview",
+        width: 1560,
+        height: 1220,
+      },
+    ],
     output: "Total packets: 4\nTotal captured bytes: 420\nProtocols: DNS 2, TCP 2\nTop source: 192.168.1.10 (3 packets)" },
   { slug: "rwanda-health-information-exchange", why: "Care suffers when health records cannot follow the patient. Exchanging them safely means knowing who is asking, limiting what they see and being able to audit it, which is why identity and monitoring belong in the design from the start.", title: "Rwanda Health Information Exchange", org: "Mildev", contributions, status: "Mildev initiative",
     summary: "A healthcare information exchange initiative designed around secure interoperability.",
