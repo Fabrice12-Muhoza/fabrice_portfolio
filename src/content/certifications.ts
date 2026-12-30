@@ -16,6 +16,10 @@ const dtp = (title: string, date: string): Certification => ({
 
 // Newest first within each group.
 export const certifications: Certification[] = [
+  { group: netacad, title: "Endpoint Security", provider: "CyberHub Academy", date: "29 December 2026",
+    signatory: "Instructor: Raymond NDACYAYISABA", certId: "570f79d9-3068-4acd-8314-e789035c386e",
+    verifyUrl: verify("570f79d9-3068-4acd-8314-e789035c386e"),
+    description: "Course completion covering endpoint protection and security fundamentals." },
   { group: netacad, title: "Cybersecurity Essentials", provider: "CyberHub Academy", date: "21 December 2026",
     signatory: "Instructor: Raymond NDACYAYISABA", certId: "1cd2ae87-4f4c-413c-b40c-a2b9b01461f6", verifyUrl: verify("1cd2ae87-4f4c-413c-b40c-a2b9b01461f6"),
     description: "Course completion covering core cybersecurity concepts and defences." },
@@ -41,4 +45,4 @@ export const certifications: Certification[] = [
   dtp("Cyber Security Risks and Social Media", "11 October 2025"),
 ];
 
-export const pending = ["Endpoint Security", "Introduction to Modern AI"];
+export const pending = ["Introduction to Modern AI"];
